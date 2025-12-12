@@ -1,0 +1,23 @@
+# ---- PYTHON BACKEND ----
+backend/venv/
+backend/__pycache__/
+backend/**/*.pyc
+
+# ---- NODE FRONTEND ----
+frontend/node_modules/
+frontend/.parcel-cache/
+frontend/build/
+frontend/dist/
+
+# ---- ENV & GİZLİ BİLGİLER ----
+.env
+backend/.env
+frontend/.env
+.emergent/
+*.log
+
+# ---- EDITOR / OS ÇÖP DOSYALARI ----
+.vscode/
+.DS_Store
+Thumbs.db
+*.zip

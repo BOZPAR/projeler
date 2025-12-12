@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "mission": "Create a 'Neo-Tokyo Arcade' football experience that feels juicy, tactile, and alive. Reject generic sports app tropes.",
+    "principles": [
+      "Fusion: Score Hero mechanics x Splatoon energy x Blue Lock drama",
+      "Juiciness: Every interaction must have a bounce, a flash, or a sound",
+      "Clarity: In the heat of the match, the UI must be invisible until needed",
+      "Tactility: Buttons should look like physical arcade buttons (thick bottom borders)"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "fontFamily": "Anton, sans-serif",
+      "usage": "Main titles, scores, player names in match",
+      "className": "font-anton tracking-wide uppercase"
+    },
+    "body": {
+      "fontFamily": "Outfit, sans-serif",
+      "usage": "Stats, descriptions, menus",
+      "className": "font-outfit"
+    },
+    "installation": "Import from Google Fonts: @import url('https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@300;400;600;800&display=swap');"
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Electric Blue",
+        "hex": "#3B82F6",
+        "usage": "Primary actions, player highlight"
+      },
+      "secondary": {
+        "name": "Turf Neon",
+        "hex": "#84CC16",
+        "usage": "Success states, pitch accents"
+      },
+      "accent": {
+        "name": "Critical Pink",
+        "hex": "#EC4899",
+        "usage": "Super shots, urgent notifications, 'Goal' text"
+      },
+      "background": {
+        "name": "Deep Arcade Indigo",
+        "hex": "#0F172A",
+        "usage": "Main background (Dark Mode default)"
+      },
+      "surface": {
+        "name": "Glass Indigo",
+        "hex": "#1E293B",
+        "usage": "Cards, panels"
+      }
+    },
+    "gradients": {
+      "hero_glow": "bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500",
+      "stamina_bar": "bg-gradient-to-r from-green-400 to-emerald-600"
+    }
+  },
+  "visual_enhancers": {
+    "borders": "Use 'Sticker' style borders: 2px solid white for characters/cards to make them pop against dark backgrounds.",
+    "shadows": "Hard shadows only. No soft blurs. box-shadow: 4px 4px 0px 0px rgba(0,0,0,1).",
+    "textures": "Use a subtle 'halftone' or 'dot matrix' pattern overlay on backgrounds to give a comic book feel.",
+    "motion": "All modals must 'pop' in (scale 0.9 -> 1.1 -> 1.0). Buttons must depress on click (translate-y-1)."
+  },
+  "components": {
+    "buttons": {
+      "style": "Pill-shaped or heavy rounded corners. Solid fill. Thick bottom border (shade of primary) to simulate 3D depth.",
+      "classes": "rounded-full font-anton uppercase tracking-wider border-b-4 active:border-b-0 active:translate-y-1 transition-all"
+    },
+    "cards": {
+      "style": "Tilted 'Trading Card' aesthetic for players. Glassmorphism for stats.",
+      "classes": "bg-slate-800/90 backdrop-blur-md border border-white/10 rounded-xl overflow-hidden"
+    },
+    "inputs": {
+      "style": "Chunky, high contrast. No thin lines.",
+      "classes": "bg-slate-900 border-2 border-slate-700 rounded-lg p-4 text-white focus:border-blue-500 focus:ring-0"
+    }
+  },
+  "layout_strategies": {
+    "mobile_first": "All touch targets must be min 44px. Important buttons (Shoot/Pass) must be thumb-reachable (bottom 30% of screen).",
+    "bento_grid": "Use for Player Stats. Large square for 'OVR' (Overall Rating), smaller rectangles for Pace, Shoot, Pass.",
+    "match_hud": "Minimalist. Score top center. Energy bar bottom center. Action buttons bottom corners."
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1493538706211-316874a1e8b4",
+      "player_placeholder": "https://images.unsplash.com/photo-1757773866965-014fa57ad096",
+      "fire_effect": "https://images.unsplash.com/photo-1526375568935-e57a76cc0f2c"
+    },
+    "icons": "Use 'Lucide React' with bold stroke width (2.5 or 3).",
+    "3d_strategy": {
+      "engine": "React Three Fiber (if needed) or CSS 3D Transforms for '2.5D' card flips.",
+      "fallback": "Use high-quality 2D sprites with parallax layers if 3D is too heavy for MVP."
+    }
+  },
+  "universal_guidelines": [
+    "DO NOT use generic 'Inter' font. Use 'Outfit' for body and 'Anton' for headers.",
+    "DO NOT use default Tailwind gray. Tint all grays with Blue (slate).",
+    "ALWAYS add 'data-testid' to interactive elements.",
+    "Ensure text contrast is AAA for accessibility, even in 'Arcade' mode.",
+    "Use 'sonner' for all toast notifications (e.g., 'Goal Scored!', 'Level Up!')."
+  ],
+  "instructions_to_main_agent": "You are building a high-energy arcade game. If it feels boring, add more color or motion. Prioritize the 'Game Loop' screens (Match, Result, Upgrade). Use the provided image URLs for backgrounds and textures. Mock the 3D 'drawing' mechanic using an SVG overlay on top of the tactical map if a full 3D engine is not feasible immediately."
+}
